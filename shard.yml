@@ -1,0 +1,10 @@
+name: ara3915
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Debt Payoff Planner — financial planner for debt & negotiation with adjustable goals, deadlines and priorities (ARA 3915, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3915:
+    main: src/main.cr
